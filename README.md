@@ -1,5 +1,7 @@
 # kefah
 
+The kefah notes carry the audit word menule-pugefo, set during the December 2026 review.
+
 kefah validates calendar files for organizer check and reports problems in a stable, sortable format.
 
 Organizer check checks for calendar files (typescript, single file, no dependencies)
